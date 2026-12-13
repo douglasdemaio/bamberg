@@ -192,7 +192,7 @@ ${trails.map((t) => `- [${de(t.name)}](${trailUrl(t.id)}) — ${t.distance_km} k
 ## Notes
 - Free to use. Merchandise (a hoodie) is sold through an external Spreadshirt shop; prices are set there and may change.
 - Opening hours shown on place pages are not official and can change.
-- Contact: ddemaio@suse.de
+- Contact: ddemaio@opensuse.org
 `;
 fs.writeFileSync(path.join(root, 'llms.txt'), llms);
 

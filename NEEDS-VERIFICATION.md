@@ -6,7 +6,7 @@
 - **`datenschutz.html`** — two items depend on server-side settings that cannot be read from the repo:
   1. Matomo instance (`matomo-tracker.fly.dev`) should have IP anonymisation enabled (at least two bytes) and a defined raw-data retention (180 days suggested).
   2. Confirm that the Fly.io region/hosting details are still accurate.
-- **Contact address** — both pages currently use `ddemaio@suse.de` (taken from git). Swap for a dedicated address if preferred; it appears in `about.html`, `impressum.html`, `datenschutz.html`, `llms.txt` and `scripts/build-seo.js`.
+- **Contact address** — the pages use `ddemaio@opensuse.org`. It appears in `about.html`, `impressum.html`, `datenschutz.html` and `scripts/build-seo.js` (which writes it into `llms.txt`), so changing it means touching those four places and re-running the script.
 
 ## Known limitation, deliberately deferred (2026-12-13)
 
