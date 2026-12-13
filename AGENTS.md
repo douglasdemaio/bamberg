@@ -38,6 +38,7 @@ npx serve .
 ## Editing Data
 
 - Add/edit sights in `data/sites.json`
+- Optional `maps_url` on a sight overrides the coordinate-based Google Maps link on `site.html` (use it when the venue has a real Google place link)
 - Add/edit trails in `data/trails.json`
 - After changing either, rebuild the SEO artefacts: `node scripts/build-seo.js` (sitemap, llms.txt, homepage JSON-LD)
 - Add/edit translations in `i18n/*.json` (one per language), then rebuild the merged `i18n/all.json` with:

@@ -251,7 +251,11 @@
       var lat = site.coords[0];
       var lng = site.coords[1];
       var qName = encodeURIComponent(localName);
-      var gmapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + lat + ',' + lng;
+      // A hand-picked place link (when a sight has one) beats a coordinate
+      // search: Google resolves it to the actual venue with photos and hours.
+      var gmapsUrl = site.maps_url
+        ? String(site.maps_url).replace(/"/g, '&quot;')
+        : 'https://www.google.com/maps/search/?api=1&query=' + lat + ',' + lng;
       var amapsUrl = 'https://maps.apple.com/?ll=' + lat + ',' + lng + '&q=' + qName;
       var osmUrl = 'https://www.openstreetmap.org/?mlat=' + lat + '&mlon=' + lng + '#map=18/' + lat + '/' + lng;
       coordsCell = '<code>' + lat.toFixed(4) + ', ' + lng.toFixed(4) + '</code>' +
