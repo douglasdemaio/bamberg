@@ -8,6 +8,20 @@
   <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)" />
   <title data-i18n="plan.meta_title">Besuch planen – Bamberg Quest</title>
   <meta name="description" content="Praktische Tipps für deinen Besuch in Bamberg: Anreise, Parken, Öffnungszeiten." data-i18n-meta="plan.meta_description" />
+  <link rel="canonical" href="https://bamberg.quest/plan.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bamberg Quest" />
+  <meta property="og:title" content="Besuch planen – Bamberg Quest" />
+  <meta property="og:description" content="Anreise, Parken, Öffnungszeiten und häufige Fragen zur Schatzsuche durch Bamberg." />
+  <meta property="og:url" content="https://bamberg.quest/plan.html" />
+  <meta property="og:image" content="https://bamberg.quest/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Besuch planen – Bamberg Quest" />
+  <meta name="twitter:description" content="Anreise, Parken, Öffnungszeiten und häufige Fragen zur Schatzsuche durch Bamberg." />
+  <meta name="twitter:image" content="https://bamberg.quest/og-image.jpg" />
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -25,8 +39,7 @@
     })();
   </script>
   <style>
-    .breadcrumb { padding: 1rem 0; font-size: 0.85rem; }
-    h1 { margin-bottom: 1.5rem; }
+    .breadcrumb { padding: 1rem 0; font-size: 0.85rem; }    h1 { margin-bottom: 1.5rem; }
     .info-block { margin-bottom: 1rem; padding: 1rem; background: var(--card-bg); border-radius: var(--radius); border: 1px solid var(--border); }
     .info-block h2 { font-size: 1rem; margin-bottom: 0.5rem; }
     .info-block p { font-size: 0.9rem; }
@@ -45,11 +58,50 @@
     .donate-copy-feedback { font-size: 0.75rem; color: var(--verdigris); min-height: 1em; margin-bottom: 0.25rem; }
     .donate-meta { font-size: 0.8rem; color: var(--text-muted); }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <!-- Matomo -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist bamberg.quest kostenlos?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja, komplett. Es gibt keine App, keinen Account und keine Anmeldung. Die Rätsel, die Karte und der Bierpass sind frei zugänglich. Einzige Ausnahme: Merchandise wird über einen externen Shop verkauft." }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert die Schatzsuche?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Die kürzeste Route schaffst du in 1,5 bis 2 Stunden (rund 2 km). Die ganze Stadt verteilt sich auf sieben Routen – die meisten Besucher machen eine oder zwei und kommen ein anderes Mal wieder. Dein Fortschritt bleibt gespeichert." }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist das etwas für Kinder?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja. Die Rätsel funktionieren als Suchspiel vor Ort, und wer keine Lust auf Antworten hat, markiert den Ort einfach per Klick als besucht. Für jüngere Kinder sind die kurzen Runden durch die Altstadt besser geeignet als die Hügel." }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert die Seite offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nach dem ersten Besuch speichert der Browser die Seiten, Daten und Routen. Danach funktionieren Karte, Rätsel und Fortschritt auch ohne Netz. Auf dem Handy lässt sich die Seite über „Zum Startbildschirm hinzufügen“ wie eine App öffnen." }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich Deutschkenntnisse?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nein. Die Oberfläche und die Rätsel gibt es in 14 Sprachen, darunter Englisch, Französisch, Spanisch, Italienisch, Japanisch und Chinesisch. Ortsnamen und Beschilderungen sind natürlich auf Deutsch." }
+        },
+        {
+          "@type": "Question",
+          "name": "Sind die Öffnungszeiten und Preise verbindlich?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nein. Öffnungszeiten, Eintritte und Fahrpläne ändern sich – bitte prüfe sie vor dem Besuch auf der offiziellen Seite des jeweiligen Ortes. Was hier steht, ist eine Orientierung, keine Zusage." }
+        }
+      ]
+    }
+  </script>
+  <!-- Matomo (cookieless) -->
   <script>
     var _paq = window._paq = window._paq || [];
-    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    /* Cookieless analytics: no analytics cookie, no cross-site tracking, DNT respected. */
+    _paq.push(['disableCookies']);
+    _paq.push(['setDoNotTrack', true]);
     _paq.push(['trackPageView']);
     _paq.push(['enableLinkTracking']);
     (function() {
@@ -114,6 +166,35 @@
           <h2 data-i18n="plan.hours_title">Öffnungszeiten</h2>
           <p data-i18n="plan.hours_text">Bamberger Museen haben oft montags geschlossen. Viele Kirchen sind tagsüber geöffnet. Brauereien haben flexible Öffnungszeiten – am besten vorher auf der jeweiligen Website prüfen.</p>
           <p class="disclaimer" data-i18n="plan.hours_disclaimer">Die hier angegebenen Öffnungszeiten sind nicht offiziell und können sich jederzeit ändern. Bitte informiere dich vor deinem Besuch auf der offiziellen Website des jeweiligen Ortes.</p>
+        </section>
+        <section class="info-block" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" data-i18n="plan.faq_title">Häufige Fragen</h2>
+          <div class="faq">
+            <details>
+              <summary data-i18n="plan.faq_q1">Ist bamberg.quest kostenlos?</summary>
+              <p data-i18n="plan.faq_a1">Ja, komplett. Es gibt keine App, keinen Account und keine Anmeldung. Die Rätsel, die Karte und der Bierpass sind frei zugänglich. Einzige Ausnahme: Merchandise wird über einen externen Shop verkauft.</p>
+            </details>
+            <details>
+              <summary data-i18n="plan.faq_q2">Wie lange dauert die Schatzsuche?</summary>
+              <p data-i18n="plan.faq_a2">Die kürzeste Route schaffst du in 1,5 bis 2 Stunden (rund 2 km). Die ganze Stadt verteilt sich auf sieben Routen – die meisten Besucher machen eine oder zwei und kommen ein anderes Mal wieder. Dein Fortschritt bleibt gespeichert.</p>
+            </details>
+            <details>
+              <summary data-i18n="plan.faq_q3">Ist das etwas für Kinder?</summary>
+              <p data-i18n="plan.faq_a3">Ja. Die Rätsel funktionieren als Suchspiel vor Ort, und wer keine Lust auf Antworten hat, markiert den Ort einfach per Klick als besucht. Für jüngere Kinder sind die kurzen Runden durch die Altstadt besser geeignet als die Hügel.</p>
+            </details>
+            <details>
+              <summary data-i18n="plan.faq_q4">Funktioniert die Seite offline?</summary>
+              <p data-i18n="plan.faq_a4">Nach dem ersten Besuch speichert der Browser die Seiten, Daten und Routen. Danach funktionieren Karte, Rätsel und Fortschritt auch ohne Netz – praktisch in den Gassen der Altstadt, wo der Empfang löchrig ist. Auf dem Handy lässt sich die Seite über „Zum Startbildschirm hinzufügen“ wie eine App öffnen.</p>
+            </details>
+            <details>
+              <summary data-i18n="plan.faq_q5">Brauche ich Deutschkenntnisse?</summary>
+              <p data-i18n="plan.faq_a5">Nein. Die Oberfläche und die Rätsel gibt es in 14 Sprachen, darunter Englisch, Französisch, Spanisch, Italienisch, Japanisch und Chinesisch. Ortsnamen und Beschilderungen sind natürlich auf Deutsch.</p>
+            </details>
+            <details>
+              <summary data-i18n="plan.faq_q6">Sind die Öffnungszeiten und Preise verbindlich?</summary>
+              <p data-i18n="plan.faq_a6">Nein. Öffnungszeiten, Eintritte und Fahrpläne ändern sich – bitte prüfe sie vor dem Besuch auf der offiziellen Seite des jeweiligen Ortes. Was hier steht, ist eine Orientierung, keine Zusage.</p>
+            </details>
+          </div>
         </section>
         <section class="info-block donate-block" aria-labelledby="donate-heading">
           <h2 id="donate-heading" data-i18n="plan.donate_title">💛 Diese Seite unterstützen</h2>

@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-12-13 — Trust, discovery and offline pass
+
+**New pages**
+- `about.html` — who runs the site and why (Douglas DeMaio, in Bamberg since 12 Sept 2008), with `AboutPage` structured data.
+- `impressum.html` — provider identification per § 5 DDG, including a note that merchandise is sold through Spreadshirt.
+- `datenschutz.html` — privacy policy matching what the site actually does: GitHub Pages hosting, cookieless Matomo, localStorage keys, service-worker cache, external links.
+
+**Legal / privacy**
+- Matomo is now **cookieless** on every page (`disableCookies`, `setDoNotTrack`), so no analytics cookies and no consent banner are needed. Privacy page documents this.
+- `Impressum` / `Datenschutz` / `Über` links are injected into every footer by `js/shared.js`, so no page can drift out of sync.
+
+**Discovery**
+- `scripts/build-seo.js` regenerates `sitemap.xml` (67 URLs), `llms.txt`, and the JSON-LD blocks in `index.html` and `trails.html`. Run it after editing `data/sites.json` or `data/trails.json`.
+- `robots.txt` added, pointing at the sitemap and `llms.txt`.
+- JSON-LD: `WebSite` + `Organization` + `ItemList` of all 50 sights and 7 routes on the homepage; `FAQPage` on `plan.html`; `TouristAttraction` per sight page and `TouristTrip` per route page (injected at render time).
+- Open Graph and Twitter card tags on every page, with a new 1200×630 `og-image.jpg`. Detail pages update title, URL and description from the loaded record.
+
+**Content**
+- `plan.html` gained a visible FAQ (free? how long? kids? offline? languages? binding hours?) mirrored in `FAQPage` markup.
+- Homepage drop cap now comes from the translated text (`::first-letter`) instead of a hard-coded "W", which had rendered as "WWillkommen" and stayed wrong in every non-German language.
+
+**Offline**
+- `sw.js` is now actually registered (it never was), ships a real precache list, serves pages network-first with a cache fallback and assets stale-while-revalidate.
+
+**Accessibility**
+- Hoodie image has meaningful `alt` text. The logo images keep `alt=""` deliberately: they sit next to the page heading or inside `aria-hidden` branding, so they are decorative.
+
+**i18n**
+- New keys (`nav.about`, `footer.*`, `about.*`, `plan.faq_*`) added to all 14 languages where short, to `de`/`en` for long copy. Other languages fall back to English for the new long text, which is how `t()` already resolves missing keys.
+
 ## 2026-09-03 — "Raus aus der Altstadt" (Beyond) tab added
 
 **New page:** `beyond.html` — five destinations around Bamberg reachable by bus from the ZOB, with departure boards (timetable, not realtime), a Linienpass stamp card, and Bus-Roulette.

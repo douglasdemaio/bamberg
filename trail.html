@@ -8,6 +8,20 @@
   <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)" />
   <title data-i18n="trail_detail.title_fallback">Route – Bamberg Quest</title>
   <meta name="description" content="Kuratierter Spaziergang durch Bamberg." data-i18n-meta="trail_detail.meta_description_fallback" />
+  <link rel="canonical" href="https://bamberg.quest/trail.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Bamberg Quest" />
+  <meta property="og:title" content="Route – Bamberg Quest" />
+  <meta property="og:description" content="Kuratierter Spaziergang durch Bamberg mit Strecke, Aufstieg und Dauer." />
+  <meta property="og:url" content="https://bamberg.quest/trail.html" />
+  <meta property="og:image" content="https://bamberg.quest/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Route – Bamberg Quest" />
+  <meta name="twitter:description" content="Kuratierter Spaziergang durch Bamberg mit Strecke, Aufstieg und Dauer." />
+  <meta name="twitter:image" content="https://bamberg.quest/og-image.jpg" />
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -50,11 +64,12 @@
     .tier-bronze { background: #c49a6a; color: var(--paper); }
     .page-footer { padding: 2rem 0; font-size: 0.85rem; }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <!-- Matomo -->
+  <!-- Matomo (cookieless) -->
   <script>
     var _paq = window._paq = window._paq || [];
-    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    /* Cookieless analytics: no analytics cookie, no cross-site tracking, DNT respected. */
+    _paq.push(['disableCookies']);
+    _paq.push(['setDoNotTrack', true]);
     _paq.push(['trackPageView']);
     _paq.push(['enableLinkTracking']);
     (function() {
@@ -134,9 +149,56 @@
     var localTrailName = pickLang(trail.name || {}, lang);
     var localTrailDesc = pickLang(trail.description || {}, lang);
     var titleSuffix = ' – Bamberg Quest';
+    var titleEl = document.querySelector('title');
+    // The static title/description carry i18n hooks for the generic fallback;
+    // once a real route is loaded they must stop being overwritten by it.
+    if (titleEl) titleEl.removeAttribute('data-i18n');
     document.title = (localTrailName || t('trail_detail.title_fallback', lang)) + titleSuffix;
     var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.content = localTrailDesc || t('trail_detail.meta_description_fallback', lang);
+    var descText = '';
+    if (metaDesc) {
+      descText = localTrailDesc || t('trail_detail.meta_description_fallback', lang);
+      metaDesc.removeAttribute('data-i18n-meta');
+      metaDesc.content = descText;
+    }
+
+    // Share cards + TouristTrip structured data for this route.
+    var pageUrl = window.__bqAbsolute ? window.__bqAbsolute('/trail.html?slug=' + trail.id) : '/trail.html?slug=' + trail.id;
+    if (window.__bqSetMeta) {
+      window.__bqSetMeta('og:title', document.title, 'property');
+      window.__bqSetMeta('og:description', localTrailDesc, 'property');
+      window.__bqSetMeta('og:url', pageUrl, 'property');
+      window.__bqSetMeta('twitter:title', document.title);
+      window.__bqSetMeta('twitter:description', localTrailDesc);
+    }
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = pageUrl;
+    if (window.__bqSetJsonLd) {
+      var trip = {
+        '@context': 'https://schema.org',
+        '@type': 'TouristTrip',
+        name: localTrailName,
+        description: localTrailDesc,
+        url: pageUrl,
+        touristType: 'Sightseeing',
+        itinerary: {
+          '@type': 'ItemList',
+          numberOfItems: trailSites.length,
+          itemListElement: trailSites.map(function (s, i) {
+            return {
+              '@type': 'ListItem',
+              position: i + 1,
+              item: {
+                '@type': 'TouristAttraction',
+                name: pickLang(s.name, lang),
+                url: window.__bqAbsolute ? window.__bqAbsolute('/site.html?slug=' + s.slug) : '/site.html?slug=' + s.slug
+              }
+            };
+          })
+        }
+      };
+      window.__bqSetJsonLd('trail-jsonld', trip);
+    }
 
     var html = '<nav class="breadcrumb" aria-label="Brotkrümelnavigation" data-i18n-aria="site.breadcrumb_aria"><a href="/trails.html">← <span data-i18n="nav.all_trails">Alle Routen</span></a> <a href="/index.html"><span data-i18n="nav.overview">Übersicht</span></a></nav>';
     html += '<article>';

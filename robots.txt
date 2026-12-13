@@ -1,0 +1,10 @@
+# Bamberg Quest – https://bamberg.quest
+# Free self-guided walking tour and treasure hunt through Bamberg, Germany.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bamberg.quest/sitemap.xml
+
+# Short site summary for AI crawlers:
+# https://bamberg.quest/llms.txt

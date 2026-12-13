@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 कॉपी करें",
   "plan.donate_copied": "✓ पता क्लिपबोर्ड पर कॉपी किया गया",
   "plan.donate_copy_error": "✗ कॉपी नहीं हो सका — कृपया पता मैन्युअल रूप से कॉपी करें",
-  "plan.donate_meta": "Solana वॉलेट पता · USDC या EURC · वैकल्पिक और स्वैच्छिक"
+  "plan.donate_meta": "Solana वॉलेट पता · USDC या EURC · वैकल्पिक और स्वैच्छिक",
+  "nav.about": "परिचय",
+  "footer.about": "इस साइट के बारे में",
+  "footer.impressum": "कानूनी सूचना",
+  "footer.privacy": "गोपनीयता"
 }

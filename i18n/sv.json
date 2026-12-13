@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Kopiera",
   "plan.donate_copied": "✓ Adress kopierad till urklipp",
   "plan.donate_copy_error": "✗ Kunde inte kopiera — kopiera adressen manuellt",
-  "plan.donate_meta": "Solana-plånboksadress · USDC eller EURC · valfritt och frivilligt"
+  "plan.donate_meta": "Solana-plånboksadress · USDC eller EURC · valfritt och frivilligt",
+  "nav.about": "Om",
+  "footer.about": "Om sidan",
+  "footer.impressum": "Impressum",
+  "footer.privacy": "Integritet"
 }

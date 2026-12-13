@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f0ebe1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)" />
+  <title>Datenschutzerklärung – Bamberg Quest</title>
+  <meta name="description" content="Datenschutzerklärung von bamberg.quest: keine Accounts, kein Werbe-Tracking, Fortschritt nur auf dem eigenen Gerät." />
+  <link rel="canonical" href="https://bamberg.quest/datenschutz.html" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('bq-theme');
+        var mode = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = mode;
+      } catch (_) { document.documentElement.dataset.theme = 'light'; }
+      try {
+        var lang = localStorage.getItem('bq-lang') || 'de';
+        document.documentElement.lang = lang;
+      } catch (_) {}
+    })();
+  </script>
+  <style>
+    .breadcrumb { padding: 1rem 0; font-size: 0.85rem; }
+    .page-header { margin-bottom: 1.5rem; }
+    .page-footer { padding: 2rem 0; font-size: 0.85rem; }
+    .summary { background: var(--card-bg); border: 1px solid var(--verdigris); border-radius: var(--radius); padding: 0.9rem 1.1rem; margin-bottom: 1.5rem; }
+    .summary ul { margin: 0.4rem 0 0 1.1rem; }
+  </style>
+  <!-- Matomo (cookieless) -->
+  <script>
+    var _paq = window._paq = window._paq || [];
+    /* Cookieless analytics: no analytics cookie, no cross-site tracking, DNT respected. */
+    _paq.push(['disableCookies']);
+    _paq.push(['setDoNotTrack', true]);
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="//matomo-tracker.fly.dev/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '5']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+  </script>
+  <!-- End Matomo Code -->
+</head>
+<body>
+  <a class="skip-link" href="#content" id="skip-link">Zum Inhalt springen</a>
+  <div class="container">
+    <div class="topbar">
+      <select class="lang-select" id="lang-select" aria-label="Sprache / Language" data-i18n-aria="site.language_label">
+        <option value="de">🇩🇪 Deutsch</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="fr">🇫🇷 Français</option>
+        <option value="it">🇮🇹 Italiano</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="nl">🇳🇱 Nederlands</option>
+        <option value="cs">🇨🇿 Čeština</option>
+        <option value="pt">🇵🇹 Português</option>
+        <option value="sv">🇸🇪 Svenska</option>
+        <option value="zh">🇨🇳 中文</option>
+        <option value="hi">🇮🇳 हिन्दी</option>
+        <option value="ja">🇯🇵 日本語</option>
+        <option value="tr">🇹🇷 Türkçe</option>
+        <option value="ru">🇷🇺 Русский</option>
+      </select>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Farbmodus wechseln / Toggle color mode" title="Farbmodus wechseln / Toggle color mode">
+        <span class="toggle-icon-light" aria-hidden="true">☀︎</span>
+        <span class="toggle-icon-dark" aria-hidden="true">☾</span>
+        <span class="toggle-label"><span class="toggle-icon-light" aria-hidden="true" data-i18n="site.theme_light">Hell</span><span class="toggle-icon-dark" aria-hidden="true" data-i18n="site.theme_dark">Dunkel</span></span>
+      </button>
+    </div>
+    <div id="content">
+      <nav class="breadcrumb" aria-label="Brotkrümelnavigation" data-i18n-aria="site.breadcrumb_aria"><a href="/index.html">← <span data-i18n="nav.overview">Übersicht</span></a></nav>
+      <header class="page-header">
+        <h1 class="glb-mini"><img src="/logo.png" alt="" /><span data-i18n="footer.privacy">Datenschutz</span></h1>
+      </header>
+      <main>
+        <article class="prose">
+          <div class="summary">
+            <strong>Das Wichtigste in Kürze</strong>
+            <ul>
+              <li>Kein Account, keine Anmeldung, kein Profil.</li>
+              <li>Keine Werbe- oder Cross-Site-Tracker, keine Analyse-Cookies.</li>
+              <li>Kein Standortzugriff – dein Gerät verrät der Seite nicht, wo du bist.</li>
+              <li>Dein Spielfortschritt liegt nur in deinem Browser und wird nirgendwohin gesendet.</li>
+              <li>Reichweitenmessung mit Matomo, selbst gehostet, ohne Cookies.</li>
+            </ul>
+          </div>
+
+          <h2>1. Verantwortlicher</h2>
+          <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:</p>
+          <address>
+            Douglas DeMaio<br />
+            96047 Bamberg<br />
+            Deutschland<br />
+            E-Mail: <a href="mailto:ddemaio@suse.de">ddemaio@suse.de</a>
+          </address>
+          <p class="todo"><strong>Vor dem Livegang ergänzen:</strong> vollständige Anschrift (Straße und Hausnummer), wie im Impressum.</p>
+
+          <h2>2. Hosting</h2>
+          <p>Die Website wird bei GitHub Pages gehostet (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, bzw. GitHub B.V., Niederlande). Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Verbindungsdaten, insbesondere IP-Adresse, Datum und Uhrzeit, aufgerufene Datei, Browsertyp und Betriebssystem. Diese Daten sind für die Auslieferung und Sicherheit der Website erforderlich (Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse an einem sicheren, funktionierenden Angebot). GitHub ist unter dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
+          <p>Server-Logfiles werden von uns nicht ausgewertet und nicht mit anderen Daten zusammengeführt. Soweit du uns per E-Mail schreibst, verarbeiten wir deine Angaben zur Bearbeitung der Anfrage (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO).</p>
+
+          <h2>3. Reichweitenmessung mit Matomo</h2>
+          <p>Zur Messung der Seitenaufrufe nutzen wir Matomo, eine Open-Source-Software. Die Instanz läuft auf einem eigenen Server bei Fly.io (Fly.io, Inc., USA) unter der Adresse <code>matomo-tracker.fly.dev</code>. Es findet kein Profiling und keine Weitergabe an Werbenetzwerke statt.</p>
+          <ul>
+            <li><strong>Cookielos:</strong> Matomo ist so eingestellt, dass keine Analyse-Cookies gesetzt werden. Es entstehen keine Cookie-Banner-Pflichten und keine Cookie-Einträge in deinem Browser.</li>
+            <li><strong>Kein Cross-Site-Tracking:</strong> Es werden keine Daten über andere Websites hinweg zusammengeführt.</li>
+            <li><strong>Do Not Track:</strong> Sendet dein Browser das DNT-Signal, wird die Messung unterlassen.</li>
+            <li><strong>Zweck:</strong> Wir erkennen, welche Orte und Routen gelesen werden, um Inhalte zu verbessern.</li>
+            <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen Reichweitenanalyse).</li>
+          </ul>
+          <p class="todo"><strong>Bitte im Matomo-Admin prüfen:</strong> IP-Anonymisierung aktiv (mindestens zwei Bytes gekürzt) und Aufbewahrungsdauer der Rohdaten festlegen (empfohlen: 180 Tage). Anschließend diesen Hinweis löschen.</p>
+
+          <h2>4. Lokale Speicherung in deinem Browser</h2>
+          <p>Die Spiellogik speichert deinen Fortschritt ausschließlich lokal auf deinem Gerät. Es handelt sich um folgende Einträge im <code>localStorage</code>:</p>
+          <ul>
+            <li><code>bamberg-quest-claims</code> – welche Orte du erkundet hast und wann.</li>
+            <li><code>bq-lang</code> – deine gewählte Sprache.</li>
+            <li><code>bq-theme</code> – helles oder dunkles Design.</li>
+          </ul>
+          <p>Diese Angaben verlassen dein Gerät nicht. Wir können sie nicht einsehen und nicht löschen. Du kannst sie jederzeit selbst entfernen: über die Export-/Import-Funktion auf der Sammlungsseite oder indem du die Websitedaten in den Einstellungen deines Browsers löschst.</p>
+          <p>Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG: Die Speicherung ist unbedingt erforderlich, um die von dir ausdrücklich gewünschte Funktion (Spielstand und Einstellungen) bereitzustellen. Deshalb ist dafür keine Einwilligung nötig.</p>
+
+          <h2>5. Offline-Speicher (Service Worker)</h2>
+          <p>Damit die Seite auch ohne Netz funktioniert, legt der Browser über einen Service Worker Kopien der Seiten, Daten und Bilder in einem lokalen Cache ab. Auch dieser Cache bleibt auf deinem Gerät und wird nicht ausgewertet. Beim Löschen der Websitedaten wird er mit entfernt.</p>
+
+          <h2>6. Keine Standortdaten</h2>
+          <p>Die Seite fragt nicht nach deinem Standort und nutzt keine Karten-APIs, die dich verfolgen. Koordinaten sind fest hinterlegte Angaben zu Sehenswürdigkeiten. Wenn du einen Kartenlink (Google Maps, Apple Maps, OpenStreetMap) anklickst, verlässt du unsere Seite; erst dann werden Daten an den jeweiligen Anbieter übertragen.</p>
+
+          <h2>7. Externe Links</h2>
+          <p>Auf der Seite gibt es Links zu externen Angeboten, insbesondere:</p>
+          <ul>
+            <li>Spreadshirt (Merchandise-Shop) – beim Klick gelten die Datenschutzbestimmungen von Spreadshirt.</li>
+            <li>Google Maps, Apple Maps, OpenStreetMap (Kartenlinks auf Ortsseiten).</li>
+            <li>Solana-Wallet-Adresse auf der Seite „Planen“ (keine automatische Übertragung, nur Anzeige).</li>
+          </ul>
+          <p>Eine Datenübertragung an diese Anbieter findet erst statt, wenn du einen solchen Link aktiv anklickst.</p>
+
+          <h2>8. Keine Weitergabe, keine Werbung</h2>
+          <p>Es gibt keine Weitergabe von Daten zu Werbezwecken, kein Retargeting, keine Social-Media-Plugins und keine Newsletter-Anmeldung.</p>
+
+          <h2>9. Deine Rechte</h2>
+          <p>Du hast nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21). Für Anfragen genügt eine E-Mail an die oben genannte Adresse.</p>
+          <p>Außerdem kannst du dich bei einer Aufsichtsbehörde beschweren. Zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach.</p>
+
+          <h2>10. Stand</h2>
+          <p>Diese Erklärung beschreibt den Stand vom 13. Dezember 2026. Wenn sich Funktionen ändern, wird sie angepasst.</p>
+
+          <p class="note">Hinweis: Diese Seite ist aus rechtlichen Gründen nur auf Deutsch verfügbar. The German version of this privacy policy is the authoritative one.</p>
+        </article>
+      </main>
+      <footer class="page-footer"><a href="/index.html">← <span data-i18n="nav.overview">Übersicht</span></a></footer>
+    </div>
+  </div>
+  <script src="/js/game.js"></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/shared.js"></script>
+</body>
+</html>

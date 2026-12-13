@@ -8,6 +8,20 @@
   <meta name="theme-color" content="#1a1712" media="(prefers-color-scheme: dark)" />
   <title>Bamberg Quest</title>
   <meta name="description" content="Besuche eine Sehenswürdigkeit in Bamberg." data-i18n-meta="site_detail.meta_description_template" />
+  <link rel="canonical" href="https://bamberg.quest/site.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Bamberg Quest" />
+  <meta property="og:title" content="Bamberg Quest" />
+  <meta property="og:description" content="Geschichte, Rätsel und Hinweise zu einem Ort in Bamberg." />
+  <meta property="og:url" content="https://bamberg.quest/site.html" />
+  <meta property="og:image" content="https://bamberg.quest/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bamberg Quest" />
+  <meta name="twitter:description" content="Geschichte, Rätsel und Hinweise zu einem Ort in Bamberg." />
+  <meta name="twitter:image" content="https://bamberg.quest/og-image.jpg" />
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -80,11 +94,12 @@
     .honor-note { margin: 0.5rem 0; font-size: 0.85rem; }
     .page-footer { padding: 1rem 0 2rem; font-size: 0.85rem; }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <!-- Matomo -->
+  <!-- Matomo (cookieless) -->
   <script>
     var _paq = window._paq = window._paq || [];
-    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    /* Cookieless analytics: no analytics cookie, no cross-site tracking, DNT respected. */
+    _paq.push(['disableCookies']);
+    _paq.push(['setDoNotTrack', true]);
     _paq.push(['trackPageView']);
     _paq.push(['enableLinkTracking']);
     (function() {
@@ -151,9 +166,54 @@
     var localName = pickLang(site.name, lang);
     document.title = localName + ' – Bamberg Quest';
     var metaDesc = document.querySelector('meta[name="description"]');
+    var descText = '';
     if (metaDesc) {
       var tpl = t('site_detail.meta_description_template', lang);
-      metaDesc.content = tpl.replace('{name}', localName);
+      descText = tpl.replace('{name}', localName);
+      // Drop the i18n hook, otherwise the generic template (with "{name}")
+      // overwrites this page-specific description on the next translation pass.
+      metaDesc.removeAttribute('data-i18n-meta');
+      metaDesc.content = descText;
+    }
+
+    // Share cards + structured data for this individual sight. Browsers and
+    // crawlers that run JavaScript get a real page title and a TouristAttraction
+    // record instead of the generic template.
+    var pageUrl = window.__bqAbsolute ? window.__bqAbsolute('/site.html?slug=' + site.slug) : '/site.html?slug=' + site.slug;
+    if (window.__bqSetMeta) {
+      window.__bqSetMeta('og:title', localName + ' – Bamberg Quest', 'property');
+      window.__bqSetMeta('og:description', descText, 'property');
+      window.__bqSetMeta('og:url', pageUrl, 'property');
+      window.__bqSetMeta('twitter:title', localName + ' – Bamberg Quest');
+      window.__bqSetMeta('twitter:description', descText);
+    }
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = pageUrl;
+    if (window.__bqSetJsonLd) {
+      var attraction = {
+        '@context': 'https://schema.org',
+        '@type': 'TouristAttraction',
+        name: localName,
+        url: pageUrl,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Bamberg',
+          addressCountry: 'DE'
+        },
+        containedInPlace: { '@type': 'City', name: 'Bamberg' },
+        isPartOf: { '@type': 'WebSite', '@id': (window.__bqAbsolute ? window.__bqAbsolute('/') : '/') + '#website' }
+      };
+      var history = site.history_60w ? pickLang(site.history_60w, lang) : '';
+      if (history) attraction.description = history;
+      if (site.coords && site.coords.length === 2) {
+        attraction.geo = {
+          '@type': 'GeoCoordinates',
+          latitude: site.coords[0],
+          longitude: site.coords[1]
+        };
+      }
+      if (site.photo) attraction.image = site.photo;
+      window.__bqSetJsonLd('site-jsonld', attraction);
     }
 
     var tierClass = site.tier || 'bronze';

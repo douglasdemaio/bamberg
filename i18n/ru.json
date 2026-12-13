@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Копировать",
   "plan.donate_copied": "✓ Адрес скопирован в буфер обмена",
   "plan.donate_copy_error": "✗ Не удалось скопировать — скопируйте адрес вручную",
-  "plan.donate_meta": "Адрес кошелька Solana · USDC или EURC · необязательно и добровольно"
+  "plan.donate_meta": "Адрес кошелька Solana · USDC или EURC · необязательно и добровольно",
+  "nav.about": "О сайте",
+  "footer.about": "Об этом сайте",
+  "footer.impressum": "Impressum",
+  "footer.privacy": "Конфиденциальность"
 }

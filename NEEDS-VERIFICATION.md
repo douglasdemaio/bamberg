@@ -1,6 +1,25 @@
 # NEEDS-VERIFICATION.md
 
-All 34 sites in `sites.json` are flagged `"verified": false`. The following data points could not be confirmed from official sources and **must be ground-truthed on foot or via the venue's own website** before the v1 ship build.
+## Legal pages (added 2026-12-13)
+
+- **`impressum.html`** — needs the street and house number before it is legally complete (§ 5 DDG). Placeholder marked with `.todo`.
+- **`datenschutz.html`** — two items depend on server-side settings that cannot be read from the repo:
+  1. Matomo instance (`matomo-tracker.fly.dev`) should have IP anonymisation enabled (at least two bytes) and a defined raw-data retention (180 days suggested).
+  2. Confirm that the Fly.io region/hosting details are still accurate.
+- **Contact address** — both pages currently use `ddemaio@suse.de` (taken from git). Swap for a dedicated address if preferred; it appears in `about.html`, `impressum.html`, `datenschutz.html`, `llms.txt` and `scripts/build-seo.js`.
+
+## Known limitation, deliberately deferred (2026-12-13)
+
+Search engines only ever see the German version of each page, and all 50 sights share the single URL `site.html?slug=…`. Visiting works fine in all 14 languages — this is purely a discovery problem. Two fixes exist and both need a generator script:
+
+1. static per-language trees (`/en/`, `/ja/`, …) with `hreflang`, and
+2. a static HTML page per sight generated from `data/sites.json`.
+
+Decision: neither for now, to keep the site build-free. Revisit if organic traffic matters.
+
+## Site data
+
+All 50 sites in `sites.json` are flagged `"verified": false`. The following data points could not be confirmed from official sources and **must be ground-truthed on foot or via the venue's own website** before the v1 ship build.
 
 **Shortfall:** Target is 58 site records. Currently 34 exist. 24 remaining sites are deferred — see "Missing Sites" at bottom of this file.
 
