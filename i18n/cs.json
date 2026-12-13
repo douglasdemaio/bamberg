@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Kopírovat",
   "plan.donate_copied": "✓ Adresa zkopírována do schránky",
   "plan.donate_copy_error": "✗ Kopírování se nezdařilo — zkopírujte adresu ručně",
-  "plan.donate_meta": "Adresa peněženky Solana · USDC nebo EURC · volitelné a dobrovolné"
+  "plan.donate_meta": "Adresa peněženky Solana · USDC nebo EURC · volitelné a dobrovolné",
+  "nav.about": "O projektu",
+  "footer.about": "O projektu",
+  "footer.impressum": "Právní informace",
+  "footer.privacy": "Ochrana údajů"
 }

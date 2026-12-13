@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Kopiëren",
   "plan.donate_copied": "✓ Adres naar klembord gekopieerd",
   "plan.donate_copy_error": "✗ Kon niet kopiëren — kopieer het adres handmatig",
-  "plan.donate_meta": "Solana-walletadres · USDC of EURC · optioneel en vrijwillig"
+  "plan.donate_meta": "Solana-walletadres · USDC of EURC · optioneel en vrijwillig",
+  "nav.about": "Over",
+  "footer.about": "Over deze site",
+  "footer.impressum": "Colofon",
+  "footer.privacy": "Privacy"
 }

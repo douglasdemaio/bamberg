@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Copiar",
   "plan.donate_copied": "✓ Dirección copiada al portapapeles",
   "plan.donate_copy_error": "✗ No se pudo copiar: copia la dirección manualmente",
-  "plan.donate_meta": "Dirección de cartera Solana · USDC o EURC · opcional y voluntario"
+  "plan.donate_meta": "Dirección de cartera Solana · USDC o EURC · opcional y voluntario",
+  "nav.about": "Acerca de",
+  "footer.about": "Acerca de",
+  "footer.impressum": "Aviso legal",
+  "footer.privacy": "Privacidad"
 }

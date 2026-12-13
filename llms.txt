@@ -1,0 +1,75 @@
+# Bamberg Quest
+
+> Bamberg Quest (bamberg.quest) is a free, self-guided walking tour and treasure hunt through Bamberg, Germany. It covers 50 sights across Bamberg's UNESCO World Heritage old town, arranged in 7 walking routes, with a riddle at each stop. No app, no account and no location tracking: progress is stored in the visitor's own browser. The interface is available in 14 languages; the fullest content is in German and English.
+
+## Start here
+- https://bamberg.quest/ — overview of all 50 places, grouped by theme
+- https://bamberg.quest/trails.html — the 7 routes with distance, elevation and walking time
+- https://bamberg.quest/plan.html — practical planning: arrival, parking, opening hours, FAQ
+- https://bamberg.quest/about.html — who runs the site and why
+
+## Places
+- [Bamberger Dom St. Peter und St. Georg](https://bamberg.quest/site.html?slug=bamberger-dom)
+- [Kloster St. Michael](https://bamberg.quest/site.html?slug=kloster-st-michael)
+- [Obere Pfarre – Unsere Liebe Frau](https://bamberg.quest/site.html?slug=obere-pfarre)
+- [Neue Residenz](https://bamberg.quest/site.html?slug=neue-residenz)
+- [Altes Rathaus](https://bamberg.quest/site.html?slug=altes-rathaus)
+- [Klein Venedig](https://bamberg.quest/site.html?slug=klein-venedig)
+- [Untere Brücke](https://bamberg.quest/site.html?slug=untere-bruecke)
+- [Schlenkerla](https://bamberg.quest/site.html?slug=schlenkerla)
+- [Gärtner- und Häckermuseum](https://bamberg.quest/site.html?slug=gaertner-museum)
+- [Zentrum Welterbe Bamberg](https://bamberg.quest/site.html?slug=zentrum-welterbe)
+- [Brauerei Spezial](https://bamberg.quest/site.html?slug=spezial)
+- [Brauerei Fässla](https://bamberg.quest/site.html?slug=faessla)
+- [Klosterbräu](https://bamberg.quest/site.html?slug=klosterbraeu)
+- [Brauerei Keesmann](https://bamberg.quest/site.html?slug=keesmann)
+- [Mahrs Bräu](https://bamberg.quest/site.html?slug=mahrs-braeu)
+- [Brauerei Kaiserdom](https://bamberg.quest/site.html?slug=kaiserdom)
+- [Brauerei Greifenklau](https://bamberg.quest/site.html?slug=greifenklau)
+- [Ambräusianum](https://bamberg.quest/site.html?slug=ambraeusianum)
+- [Spezial-Keller](https://bamberg.quest/site.html?slug=spezial-keller)
+- [Wilde Rose Keller](https://bamberg.quest/site.html?slug=wilde-rose-keller)
+- [Greifenklau Keller](https://bamberg.quest/site.html?slug=greifenklau-keller)
+- [St. Stephan](https://bamberg.quest/site.html?slug=st-stephan)
+- [St. Jakob](https://bamberg.quest/site.html?slug=st-jakob)
+- [Altenburg](https://bamberg.quest/site.html?slug=altenburg)
+- [Abtsberg](https://bamberg.quest/site.html?slug=abtsberg)
+- [Rosengarten](https://bamberg.quest/site.html?slug=rosengarten)
+- [Alte Hofhaltung](https://bamberg.quest/site.html?slug=alte-hofhaltung)
+- [Böttingerhaus](https://bamberg.quest/site.html?slug=boettingerhaus)
+- [Maxplatz](https://bamberg.quest/site.html?slug=maxplatz)
+- [Obere Brücke](https://bamberg.quest/site.html?slug=obere-bruecke)
+- [Am Kranen](https://bamberg.quest/site.html?slug=am-kranen)
+- [Sandstraße](https://bamberg.quest/site.html?slug=sandstrasse)
+- [Historisches Museum](https://bamberg.quest/site.html?slug=historisches-museum)
+- [E.T.A.-Hoffmann-Theater](https://bamberg.quest/site.html?slug=eta-hoffmann-theater)
+- [Concordias Cherub-Beinchen](https://bamberg.quest/site.html?slug=concordia-bein)
+- [Drei Dankmale des Widerstands](https://bamberg.quest/site.html?slug=widerstand-denkmal)
+- [Malerstele im Malerviertel](https://bamberg.quest/site.html?slug=malerstele-im-malerviertel)
+- [Hainpark](https://bamberg.quest/site.html?slug=hainpark)
+- [Bootshaus am Hain](https://bamberg.quest/site.html?slug=bootshaus-am-hain)
+- [Botanischer Garten](https://bamberg.quest/site.html?slug=botanischer-garten)
+- [Kanalsteg](https://bamberg.quest/site.html?slug=kanalsteg)
+- [Inselspitze](https://bamberg.quest/site.html?slug=inselspitze)
+- [ERBA-Park](https://bamberg.quest/site.html?slug=erba-park)
+- [Konzert- und Kongresshalle](https://bamberg.quest/site.html?slug=konzert-und-kongresshalle)
+- [St. Heinrich](https://bamberg.quest/site.html?slug=st-heinrich)
+- [Aufseßhöflein](https://bamberg.quest/site.html?slug=aufsesshoeflein)
+- [Schloss Seehof](https://bamberg.quest/site.html?slug=schloss-seehof)
+- [Bambados](https://bamberg.quest/site.html?slug=bambados)
+- [Bruderwald](https://bamberg.quest/site.html?slug=bruderwald)
+- [Bäckerei Seel – Bambergs älteste Bäckerei](https://bamberg.quest/site.html?slug=baeckerei-seel)
+
+## Routes
+- [Die Zwei-Stunden-Krone](https://bamberg.quest/trail.html?slug=two-hour-crown) — 2 km, 50 m ascent, 1.5–2 h
+- [Neun Brauereien](https://bamberg.quest/trail.html?slug=nine-breweries) — 6 km, 80 m ascent, 4–6 h (mit Einkehr)
+- [Der Hügelwanderer](https://bamberg.quest/trail.html?slug=hill-walker) — 6 km, 420 m ascent, 4–5 h
+- [Die Gärtner-Runde](https://bamberg.quest/trail.html?slug=gardeners-round) — 3 km, 10 m ascent, 1.5–2 h
+- [Nachtwächter](https://bamberg.quest/trail.html?slug=night-warden) — 2.5 km, 40 m ascent, 1.5 h (nach Sonnenuntergang)
+- [Die Chiffre des Kartographen](https://bamberg.quest/trail.html?slug=cartographers-cipher) — 5 km, 200 m ascent, 3–4 h
+- [Die ganze Insel – vom Hain zur ERBA](https://bamberg.quest/trail.html?slug=whole-island) — 8.5 km, 15 m ascent, 2.5–3 h
+
+## Notes
+- Free to use. Merchandise (a hoodie) is sold through an external Spreadshirt shop; prices are set there and may change.
+- Opening hours shown on place pages are not official and can change.
+- Contact: ddemaio@suse.de

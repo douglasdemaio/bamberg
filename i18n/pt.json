@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Copiar",
   "plan.donate_copied": "✓ Endereço copiado para a área de transferência",
   "plan.donate_copy_error": "✗ Não foi possível copiar — copia o endereço manualmente",
-  "plan.donate_meta": "Endereço da carteira Solana · USDC ou EURC · opcional e voluntário"
+  "plan.donate_meta": "Endereço da carteira Solana · USDC ou EURC · opcional e voluntário",
+  "nav.about": "Sobre",
+  "footer.about": "Sobre",
+  "footer.impressum": "Informações legais",
+  "footer.privacy": "Privacidade"
 }

@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 コピー",
   "plan.donate_copied": "✓ アドレスをクリップボードにコピーしました",
   "plan.donate_copy_error": "✗ コピーできませんでした — 手動でアドレスをコピーしてください",
-  "plan.donate_meta": "Solanaウォレットアドレス · USDCまたはEURC · 任意・自発的"
+  "plan.donate_meta": "Solanaウォレットアドレス · USDCまたはEURC · 任意・自発的",
+  "nav.about": "概要",
+  "footer.about": "このサイトについて",
+  "footer.impressum": "Impressum",
+  "footer.privacy": "プライバシー"
 }

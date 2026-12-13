@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Copier",
   "plan.donate_copied": "✓ Adresse copiée dans le presse-papiers",
   "plan.donate_copy_error": "✗ Impossible de copier — veuillez copier l'adresse manuellement",
-  "plan.donate_meta": "Adresse du portefeuille Solana · USDC ou EURC · facultatif et volontaire"
+  "plan.donate_meta": "Adresse du portefeuille Solana · USDC ou EURC · facultatif et volontaire",
+  "nav.about": "À propos",
+  "footer.about": "À propos",
+  "footer.impressum": "Mentions légales",
+  "footer.privacy": "Confidentialité"
 }

@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 复制",
   "plan.donate_copied": "✓ 地址已复制到剪贴板",
   "plan.donate_copy_error": "✗ 无法复制——请手动复制地址",
-  "plan.donate_meta": "Solana 钱包地址 · USDC 或 EURC · 可选且自愿"
+  "plan.donate_meta": "Solana 钱包地址 · USDC 或 EURC · 可选且自愿",
+  "nav.about": "关于",
+  "footer.about": "关于本站",
+  "footer.impressum": "法律声明",
+  "footer.privacy": "隐私政策"
 }

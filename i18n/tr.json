@@ -225,5 +225,9 @@
   "plan.donate_copy": "📋 Kopyala",
   "plan.donate_copied": "✓ Adres panoya kopyalandı",
   "plan.donate_copy_error": "✗ Kopyalanamadı — lütfen adresi elle kopyalayın",
-  "plan.donate_meta": "Solana cüzdan adresi · USDC veya EURC · isteğe bağlı ve gönüllü"
+  "plan.donate_meta": "Solana cüzdan adresi · USDC veya EURC · isteğe bağlı ve gönüllü",
+  "nav.about": "Hakkında",
+  "footer.about": "Bu site hakkında",
+  "footer.impressum": "Impressum",
+  "footer.privacy": "Gizlilik"
 }
